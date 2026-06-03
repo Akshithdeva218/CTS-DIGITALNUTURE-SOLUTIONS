@@ -1,0 +1,137 @@
+/* Universal Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body Styling */
+
+body{
+    background-color:#eef4ff;
+    font-family:Arial, sans-serif;
+}
+
+
+/* Header */
+
+header{
+
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+
+/* Main Heading */
+
+header h1{
+
+    font-size:55px;
+
+    font-weight:bold;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:15px;
+}
+
+
+/* Header Paragraph */
+
+header p{
+
+    font-size:22px;
+
+    font-style:italic;
+}
+
+
+/* Content Box */
+
+.content-box{
+
+    width:75%;
+
+    margin:50px auto;
+
+    background-color:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+
+/* Section Heading */
+
+.content-box h2{
+
+    color:#004aad;
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+    text-transform:capitalize;
+}
+
+
+/* Description Text */
+
+.description{
+
+    font-size:22px;
+
+    line-height:1.8;
+
+    letter-spacing:1px;
+
+    color:#333;
+
+    margin-bottom:30px;
+}
+
+
+/* Button */
+
+button{
+
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    font-size:20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+/* Hover Effect */
+
+button:hover{
+
+    transform:scale(1.08);
+}

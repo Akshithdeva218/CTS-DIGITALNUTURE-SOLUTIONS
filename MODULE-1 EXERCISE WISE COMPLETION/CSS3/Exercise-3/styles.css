@@ -1,0 +1,73 @@
+/* Universal Selector */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body Selector */
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#eef4ff;
+}
+
+
+/* ID Selector */
+
+#main-header{
+    background:linear-gradient(to right,#004aad,#0077ff);
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+
+/* Class Selector */
+
+.container{
+    width:80%;
+    margin:40px auto;
+}
+
+
+/* Event Card Class */
+
+.event-card{
+    background-color:white;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* Group Selector */
+
+h2,p{
+    margin-bottom:15px;
+}
+
+
+/* Button ID Selector */
+
+#register-btn{
+    background-color:#0077ff;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    font-size:18px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+
+/* Hover Effect */
+
+#register-btn:hover{
+    background-color:#004aad;
+    transform:scale(1.05);
+}

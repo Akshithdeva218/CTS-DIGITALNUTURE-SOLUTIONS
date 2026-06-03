@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Inclusion Methods</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Internal CSS -->
+    <style>
+
+        body{
+            background-color:#eef4ff;
+            font-family:Arial, sans-serif;
+            margin:0;
+        }
+
+        .internal-box{
+            background-color:white;
+            padding:25px;
+            margin:30px;
+            border-radius:12px;
+            box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>
+            CSS3 Inclusion Methods
+        </h1>
+
+        <p>
+            Inline, Internal and External CSS
+        </p>
+
+    </header>
+
+    <div class="internal-box">
+
+        <!-- Inline CSS -->
+
+        <h2 style="color:red;">
+            This heading uses Inline CSS
+        </h2>
+
+        <p class="external-text">
+
+            This paragraph uses External CSS
+            from styles.css file.
+
+        </p>
+
+        <button class="cta-button">
+
+            Register Event
+
+        </button>
+
+    </div>
+
+</body>
+
+</html>

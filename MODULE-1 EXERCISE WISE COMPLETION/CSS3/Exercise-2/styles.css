@@ -1,0 +1,78 @@
+/* =========================
+   BODY STYLES
+========================= */
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background-color:#eef4ff;
+}
+
+
+/* =========================
+   HEADER STYLES
+========================= */
+
+header{
+    background:linear-gradient(to right,#004aad,#0077ff);
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+
+/* =========================
+   CONTENT BOX STYLES
+========================= */
+
+.content-box{
+    background-color:white;
+    width:70%;
+    margin:40px auto;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/* =========================
+   HEADING STYLES
+========================= */
+
+h2{
+    color:#004aad;
+}
+
+
+/* =========================
+   PARAGRAPH STYLES
+========================= */
+
+p{
+    font-size:18px;
+    line-height:1.7;
+}
+
+
+/* =========================
+   BUTTON STYLES
+========================= */
+
+.cta-button{
+    background-color:#0077ff;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+
+/* Hover Effect */
+
+.cta-button:hover{
+    background-color:#004aad;
+    transform:scale(1.05);
+}

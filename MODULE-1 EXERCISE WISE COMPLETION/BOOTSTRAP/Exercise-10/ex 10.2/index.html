@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dismissible Alerts</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <!-- Header -->
+    <div class="bg-primary text-white text-center py-5">
+
+        <h1>Community Event Portal</h1>
+
+        <p>Bootstrap Dismissible Alerts</p>
+
+    </div>
+
+    <!-- Alerts Section -->
+    <div class="container mt-5">
+
+        <div class="bg-white p-5 shadow rounded">
+
+            <h2 class="text-primary text-center mb-4">
+                Event Notifications
+            </h2>
+
+            <!-- Success Alert -->
+            <div class="alert alert-success alert-dismissible fade show">
+
+                Registration completed successfully.
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert">
+                </button>
+
+            </div>
+
+            <!-- Warning Alert -->
+            <div class="alert alert-warning alert-dismissible fade show">
+
+                Event seats are filling quickly.
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert">
+                </button>
+
+            </div>
+
+            <!-- Danger Alert -->
+            <div class="alert alert-danger alert-dismissible fade show">
+
+                Registration closes today.
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="alert">
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

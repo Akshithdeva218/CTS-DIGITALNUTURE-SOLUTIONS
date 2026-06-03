@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Community Event Registration</title>
+</head>
+<body>
+
+    <h1>Community Event Registration</h1>
+
+    <form id="registrationForm">
+
+        <label>Name:</label><br>
+        <input type="text" name="username">
+        <span id="nameError"></span>
+
+        <br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email">
+        <span id="emailError"></span>
+
+        <br><br>
+
+        <label>Select Event:</label><br>
+
+        <select name="event">
+            <option value="">Choose Event</option>
+            <option>Music Festival</option>
+            <option>Food Carnival</option>
+            <option>Dance Show</option>
+        </select>
+
+        <span id="eventError"></span>
+
+        <br><br>
+
+        <button type="submit">
+            Register
+        </button>
+
+    </form>
+
+    <h3 id="successMessage"></h3>
+
+    <script src="main.js"></script>
+
+</body>
+</html>

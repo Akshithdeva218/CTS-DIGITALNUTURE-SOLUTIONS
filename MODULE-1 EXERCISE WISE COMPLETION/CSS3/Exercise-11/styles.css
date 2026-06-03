@@ -1,0 +1,149 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+
+    font-family:Arial, sans-serif;
+
+    background-color:#eef4ff;
+}
+
+
+/* Header */
+
+header{
+
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px;
+}
+
+
+/* Container */
+
+.container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:80px;
+}
+
+
+/* Event Card */
+
+.event-card{
+
+    width:500px;
+
+    background-color:white;
+
+    padding:50px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+}
+
+
+/* Heading */
+
+.event-card h2{
+
+    color:#004aad;
+
+    margin-bottom:20px;
+
+    font-size:40px;
+}
+
+
+/* Paragraph */
+
+.event-card p{
+
+    font-size:22px;
+
+    margin-bottom:30px;
+}
+
+
+/* Button */
+
+button{
+
+    background-color:#0077ff;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    font-size:20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+/* Hover */
+
+button:hover{
+
+    background-color:#004aad;
+}
+
+
+/* Message */
+
+#message{
+
+    margin-top:25px;
+
+    color:green;
+
+    font-size:28px;
+}
+
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+    .event-card{
+
+        width:90%;
+    }
+
+    .event-card h2{
+
+        font-size:30px;
+    }
+
+    .event-card p{
+
+        font-size:18px;
+    }
+}

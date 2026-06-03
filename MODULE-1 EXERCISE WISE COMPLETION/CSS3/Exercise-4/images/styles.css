@@ -1,0 +1,126 @@
+/* Universal Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+    font-family:Arial, sans-serif;
+    background-color:#eef4ff;
+}
+
+
+/* Hero Section */
+
+.hero-section{
+
+    height:100vh;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("images/banner.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+
+/* Overlay Content */
+
+.overlay{
+    color:white;
+}
+
+
+/* Main Heading */
+
+.overlay h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+
+/* Paragraph */
+
+.overlay p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+
+/* Button */
+
+button{
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+    border:none;
+
+    padding:15px 30px;
+
+    font-size:20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+/* Hover Effect */
+
+button:hover{
+    transform:scale(1.08);
+}
+
+
+/* Content Box */
+
+.content-box{
+
+    width:80%;
+
+    margin:50px auto;
+
+    background-color:white;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+
+/* Heading */
+
+.content-box h2{
+    color:#004aad;
+    margin-bottom:20px;
+}
+
+
+/* Paragraph */
+
+.content-box p{
+    font-size:20px;
+    line-height:1.7;
+}

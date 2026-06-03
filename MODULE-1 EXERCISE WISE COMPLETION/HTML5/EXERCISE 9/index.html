@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geolocation Event Mapping</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #dbeafe, #eff6ff);
+        }
+
+        header{
+            background: linear-gradient(to right, #004aad, #0077ff);
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .container{
+            width:50%;
+            margin:50px auto;
+            background-color:white;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        h2{
+            color:#004aad;
+        }
+
+        button{
+            background: linear-gradient(to right, #004aad, #0077ff);
+            color:white;
+            border:none;
+            padding:15px 30px;
+            font-size:18px;
+            border-radius:10px;
+            cursor:pointer;
+            margin-top:20px;
+        }
+
+        button:hover{
+            opacity:0.9;
+        }
+
+        #location{
+            margin-top:25px;
+            font-size:20px;
+            font-weight:bold;
+            color:#333;
+            line-height:1.8;
+        }
+
+        .success{
+            color:green;
+        }
+
+        .error{
+            color:red;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Geolocation Event Mapping</h1>
+        <p>Find nearby community events using your location</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Nearby Events Locator</h2>
+
+        <button onclick="findLocation()">
+            Find Nearby Events
+        </button>
+
+        <div id="location"></div>
+
+    </div>
+
+    <script>
+
+        function findLocation(){
+
+            let output =
+            document.getElementById("location");
+
+            if(navigator.geolocation){
+
+                output.innerHTML =
+                "Fetching your location...";
+
+                navigator.geolocation.getCurrentPosition(
+
+                    showPosition,
+                    showError,
+
+                    {
+                        enableHighAccuracy:true,
+                        timeout:10000,
+                        maximumAge:0
+                    }
+
+                );
+
+            }
+            else{
+
+                output.innerHTML =
+                "Geolocation is not supported.";
+            }
+        }
+
+        function showPosition(position){
+
+            let latitude =
+            position.coords.latitude;
+
+            let longitude =
+            position.coords.longitude;
+
+            document.getElementById("location")
+            .innerHTML =
+
+            "<span class='success'>Location Found ✅</span><br><br>" +
+
+            "Latitude: " + latitude + "<br>" +
+
+            "Longitude: " + longitude +
+
+            "<br><br>Nearby Community Event Found 🎉";
+        }
+
+        function showError(error){
+
+            let output =
+            document.getElementById("location");
+
+            switch(error.code){
+
+                case error.PERMISSION_DENIED:
+
+                    output.innerHTML =
+                    "<span class='error'>Permission Denied ❌</span>";
+
+                    break;
+
+                case error.POSITION_UNAVAILABLE:
+
+                    output.innerHTML =
+                    "<span class='error'>Location Unavailable ❌</span>";
+
+                    break;
+
+                case error.TIMEOUT:
+
+                    output.innerHTML =
+                    "<span class='error'>Request Timed Out ❌</span>";
+
+                    break;
+
+                default:
+
+                    output.innerHTML =
+                    "<span class='error'>Unknown Error ❌</span>";
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

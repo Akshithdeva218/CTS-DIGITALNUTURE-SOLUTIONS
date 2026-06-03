@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bootstrap JavaScript Plugins</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Header -->
+    <div class="bg-primary text-white text-center py-5">
+        <h1>Bootstrap JavaScript Plugins</h1>
+        <p>Using bootstrap.bundle.min.js</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mt-5">
+
+        <div class="card shadow p-5 text-center">
+
+            <h2 class="text-primary mb-4">
+                Bootstrap Alert Example
+            </h2>
+
+            <!-- Button -->
+            <button class="btn btn-success mb-4"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#eventInfo">
+
+                Show Event Details
+
+            </button>
+
+            <!-- Collapsible Content -->
+            <div class="collapse" id="eventInfo">
+
+                <div class="alert alert-info">
+
+                    Welcome to the Community Music Festival 2026!
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

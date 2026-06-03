@@ -1,0 +1,4 @@
+The BytecodeDemo.class file was decompiled successfully.
+The decompiler recovered the original class structure, methods, and statements.
+The decompiled code was almost identical to the original Java source code.
+This shows that Java bytecode can be reverse engineered using a decompiler.

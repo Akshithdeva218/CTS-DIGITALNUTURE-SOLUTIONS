@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Event Gallery</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #dbeafe, #eff6ff);
+        }
+
+        header{
+            background: linear-gradient(to right, #004aad, #0077ff);
+            color:white;
+            text-align:center;
+            padding:30px;
+            box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        h1{
+            margin:0;
+        }
+
+        .gallery-container{
+            width:90%;
+            margin:40px auto;
+            background-color:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0px 4px 15px rgba(0,0,0,0.2);
+        }
+
+        table{
+            width:100%;
+            border-spacing:20px;
+        }
+
+        td{
+            text-align:center;
+        }
+
+        .event-image{
+            width:100%;
+            height:220px;
+            object-fit:cover;
+            border-radius:12px;
+            border:5px solid #004aad;
+            transition:0.3s;
+            box-shadow:0px 4px 12px rgba(0,0,0,0.3);
+        }
+
+        .event-image:hover{
+            transform:scale(1.05);
+        }
+
+        caption{
+            font-size:32px;
+            font-weight:bold;
+            color:#004aad;
+            margin-bottom:25px;
+        }
+
+        .caption-text{
+            margin-top:10px;
+            font-size:18px;
+            font-weight:bold;
+            color:#333;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Community Event Image Gallery</h1>
+        <p>Memories from our local events</p>
+    </header>
+
+    <div class="gallery-container">
+
+        <table>
+
+            <caption>Past Community Events</caption>
+
+            <tr>
+
+                <td>
+                    <img src="images/event1.jpg"
+                         alt="Music Festival"
+                         title="Music Festival"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Music Festival
+                    </div>
+                </td>
+
+                <td>
+                    <img src="images/event2.jpg"
+                         alt="Food Fair"
+                         title="Food Fair"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Food Fair
+                    </div>
+                </td>
+
+                <td>
+                    <img src="images/event3.jpg"
+                         alt="Sports Day"
+                         title="Sports Day"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Sports Day
+                    </div>
+                </td>
+
+            </tr>
+
+            <tr>
+
+                <td>
+                    <img src="images/event4.jpg"
+                         alt="Dance Program"
+                         title="Dance Program"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Dance Program
+                    </div>
+                </td>
+
+                <td>
+                    <img src="images/event5.jpg"
+                         alt="Volunteer Meetup"
+                         title="Volunteer Meetup"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Volunteer Meetup
+                    </div>
+                </td>
+
+                <td>
+                    <img src="images/event6.jpg"
+                         alt="Art Exhibition"
+                         title="Art Exhibition"
+                         class="event-image">
+
+                    <div class="caption-text">
+                        Art Exhibition
+                    </div>
+                </td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+
+</html>

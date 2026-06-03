@@ -1,0 +1,154 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+    background-color:#eef4ff;
+    font-family:Arial, sans-serif;
+}
+
+
+/* Header */
+
+header{
+
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+
+/* Navigation */
+
+nav{
+
+    background-color:#003580;
+
+    padding:15px 0;
+}
+
+
+/* Navigation List */
+
+nav ul{
+
+    display:flex;
+
+    justify-content:center;
+
+    list-style:none;
+
+    gap:40px;
+}
+
+
+/* Navigation Links */
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+
+/* Hover Effect */
+
+nav ul li a:hover{
+
+    color:yellow;
+
+    border-bottom:2px solid yellow;
+}
+
+
+/* Content Section */
+
+.content{
+
+    width:80%;
+
+    margin:60px auto;
+
+    background-color:white;
+
+    padding:50px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* Heading */
+
+.content h2{
+
+    color:#004aad;
+
+    margin-bottom:20px;
+
+    font-size:40px;
+}
+
+
+/* Paragraph */
+
+.content p{
+
+    font-size:22px;
+
+    margin-bottom:30px;
+}
+
+
+/* Button */
+
+button{
+
+    background-color:#0077ff;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:10px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+
+/* Button Hover */
+
+button:hover{
+
+    background-color:#004aad;
+
+    transform:scale(1.05);
+}

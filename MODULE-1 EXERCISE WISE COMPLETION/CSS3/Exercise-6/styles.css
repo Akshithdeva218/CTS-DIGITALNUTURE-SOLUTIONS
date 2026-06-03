@@ -1,0 +1,78 @@
+/* Universal Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* Body */
+
+body{
+    background-color:#eef4ff;
+    font-family:Arial, sans-serif;
+}
+
+
+/* Header */
+
+header{
+
+    background:
+    linear-gradient(to right,#004aad,#0077ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+
+/* Main Container */
+
+.container{
+
+    width:85%;
+
+    margin:50px auto;
+}
+
+
+/* Event Card */
+
+.event-card{
+
+    background-color:white;
+
+    border:3px solid #004aad;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    border-radius:15px;
+
+    box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+
+/* Card Heading */
+
+.event-card h2{
+
+    color:#004aad;
+
+    margin-bottom:15px;
+}
+
+
+/* Card Paragraph */
+
+.event-card p{
+
+    font-size:20px;
+
+    line-height:1.7;
+}
